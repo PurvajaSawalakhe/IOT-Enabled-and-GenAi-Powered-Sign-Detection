@@ -1,0 +1,5 @@
+Need , Food , WAter , Washroom , Good , bad,go , hi , sick , thank you , sorry
+Help, Hungry, Drink , Toilet,     Yes , No , Run, Hello, Tired, Pleased , 
+Want Eat, Coldrink , Natures Call , Ok, Dont , Walk, GM , Sleep , Pleasure
+                                                Leave,GN,   Rest
+                                                      GA
